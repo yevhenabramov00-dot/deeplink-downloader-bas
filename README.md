@@ -1,3 +1,4 @@
+![Excel Image Downloader Banner](banner.png)
 # Excel Product Image & PDF Downloader (VBA Macro)
 
 > **Language / Sprache:** [English](#english) · [Deutsch](#deutsch)
