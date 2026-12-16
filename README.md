@@ -38,6 +38,7 @@ You can install the macro in under 2 minutes by pasting the code directly into E
 
 ---
 
+![Excel Image Downloader Banner](banner2.png)
 ## Deutsch
 
 ### Überblick
